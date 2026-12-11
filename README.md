@@ -116,7 +116,14 @@ python scraper_part2.py
 * Analiz ve görselleştirme modüllerini ekle
 * Pull request ile projeyi büyüt
 
+<!-- ARAT-DYNAMICS-BRAND -->
+<p align="center">
+  <a href="https://github.com/ARAT-DYNAMICS">
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-AI%20%26%20MACHINE%20LEARNING-7C3AED?style=for-the-badge" alt="AI & Machine Learning" />
+  </a>
+</p>
 
 <p align="center">
-  <sub>Design by <strong>Arat Dynamics</strong></sub>
+  <sub>Designed &amp; engineered by <strong><a href="https://github.com/ARAT-DYNAMICS">Arat Dynamics</a></strong> · Bahattin Yunus ÇETİN</sub>
 </p>
+<!-- /ARAT-DYNAMICS-BRAND -->
